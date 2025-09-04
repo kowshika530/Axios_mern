@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Kowshika",
+      "age": 19,
+      "city": "Coimbatore"
+    },
+    {
+      "id": "2",
+      "name": "Mathi",
+      "age": 20,
+      "city": "Chennai"
+    },
+    {
+      "id": "3",
+      "name": "Hima",
+      "age": 20,
+      "city": "Bangalore"
+    },
+    {
+      "name": "Swetha",
+      "age": "19",
+      "city": "Hyderabad",
+      "id": "4"
+    },
+    {
+      "id": "6",
+      "name": "Priya",
+      "age": 20,
+      "city": "Chennai"
+    },
+    {
+      "name": "Sudharshan",
+      "age": "21",
+      "city": "Mumbai",
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "name": "Surya",
+      "age": 20,
+      "city": "Delhi"
+    },
+    {
+      "id": "9",
+      "name": "Shreeja",
+      "age": 15,
+      "city": "Madurai"
+    },
+    {
+      "name": "Ragul",
+      "age": 20,
+      "city": "Pune",
+      "id": "10"
+    },
+    {
+      "id": "afbc",
+      "name": "kowshi",
+      "age": "25",
+      "city": "COIMBATORE"
+    }
+  ]
+}
